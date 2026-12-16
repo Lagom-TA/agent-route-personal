@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T02:41:40.517292+00:00",
+  "generated_at_utc": "2026-12-16T09:56:52.083547+00:00",
   "scope": "domestic_direct_and_adblock",
   "sources": {
     "china_domains": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-list.txt",
@@ -52,7 +52,7 @@
     "mihomo/webrtc-guard.yaml": "34ed50e915b356feb90368b5d5d2df88acda37b53d7ff99a26b68a4e6d3b103f",
     "sing-box/webrtc-guard.json": "d016b8949a2bfabc60efb40184529f2c84834d8344cab662c1f1e441ada51217",
     "sing-box/non-cn-ip.json": "5cdd2187483e3689da39700a8b31b3f63aa66969aa91961f94dd8e1c6104cea2",
-    "index.json": "3cea65e9e06ff1626c6fa2f61e90f23b492562d56211fbe776db63112a1c6c3d",
+    "index.json": "6204f8bf6a5ae5f1d1350322cd4b61662274debd56e16200addae4af8beccebb",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "sources.json": "831cb649cc3dfcfadb2ff476fec8c8e46977771b1d7f94e2a193f63057b8b206",
     "NOTICE.md": "913159c13407f455ccc608cf88fcf0e262b3fceb5fe7c6012e10f9052128e97f",
