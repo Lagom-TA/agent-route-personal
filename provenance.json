@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "upstream_master": "f6f4546d540f3d0928ab740d4bb867579a27949b",
+  "upstream_master": "b54dfdd63409f29025dd4b6e9c5f81be9e630b97",
   "files": {
-    "AGENTS.md": "d6d450d48c0e55b9b914e39088971ebfcf7a5f774d7dc7f889c657e27930d1d6",
-    "docs/CLIENTS.md": "4817abb25ba1f44dfd92eda9d67cdf6cb69b523b29fd9c452670d245cf81cb75",
-    "docs/DNS-WEBRTC.md": "e5bb462f99ec848609afd895a15cffe858e41fcd95bf2fe289f5d2dd6148baf0",
-    "docs/SYNC.md": "f537787f7996e65c2dcaf2662878afe2d556d56f40435ab29324d5a8bf712417",
-    "scripts/sync_rules.py": "d282a4fb15bf3a5bdeb1ce853ec3ea5f985bbac62fcf014198e5896e2a3a5a06",
+    "AGENTS.md": "e8e284a782f61f3f7df8e8270d9611da1b6ca5528a4b8da28af78bfaaa4814de",
+    "docs/CLIENTS.md": "6a51a5e69dc7812c49d8adc27d631da36e8bf1b800cedfe0912afaebfd006fa7",
+    "docs/DNS-WEBRTC.md": "fc83457f7084c7e5990d959d7e0bc0bc81b1e62932d34687e7672436c6f76413",
+    "docs/SYNC.md": "cf81b96f5f35baa04bb011d8d14c9d51db63eec1e4c46355d6d3ad969dbd808a",
+    "scripts/sync_rules.py": "8afb8d1e0f4c1fb8b353bfabcf63b0ab84f3da8d4687ad64127b7734d2f4e3e1",
     "examples/full/mihomo.yaml": "8abe8c7cf716c01412ed9e28616201972305b765eaade9b1d95d673c43ce0a17",
-    ".github/workflows/run.yml": "213261336133316168fafcbf32605a8c0b009a83a998fc68d6e23edb6d23acfe"
+    ".github/workflows/run.yml": "e4a2534dc54e563e9f8a8fef9bddd40baede3defe77f21569323bb8f635ab534"
   },
   "storage": {
     "AGENTS.md": "snapshots/source-AGENTS.md.txt",
