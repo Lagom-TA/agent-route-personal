@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "upstream_master": "f7326afc4001716de7938cfecc48b818e545e3c7",
+  "upstream_master": "c2ccf37daf5ea9fc62d04a22cbb6db27f9f4d00a",
   "files": {
     "AGENTS.md": "e8e284a782f61f3f7df8e8270d9611da1b6ca5528a4b8da28af78bfaaa4814de",
     "docs/CLIENTS.md": "6a51a5e69dc7812c49d8adc27d631da36e8bf1b800cedfe0912afaebfd006fa7",
