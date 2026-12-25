@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "upstream_repository": "ryuu-restart/agent-route",
-  "upstream_release": "0fe0e2b49c5132fdcd7848bd22542431cb03b401",
+  "upstream_release": "9f804382d33e41e545bb146122e50532aab2b3c0",
   "upstream_master": "c2ccf37daf5ea9fc62d04a22cbb6db27f9f4d00a",
-  "generated_at_utc": "2026-12-24T02:52:57.182836+00:00",
+  "generated_at_utc": "2026-12-25T02:44:11.980403+00:00",
   "publisher_version": 1
 }
